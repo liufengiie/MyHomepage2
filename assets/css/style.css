@@ -177,9 +177,11 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   font-size: 16px; color: #24503a; font-weight: 500; margin-bottom: 18px;
 }
 .hero .org { font-size: 14px; color: #3d6350; margin-bottom: 22px; }
+/* Publications hero: the single compact stat line uses role+org together */
+.hero .role.org { color: #24503a; margin-bottom: 22px; }
 /* in-page stat links (Publications hero counter) */
-.hero .org .stat-link { color: #2b7a52; border-bottom: 1px dashed rgba(43, 122, 82, .4); transition: color .2s, border-color .2s; }
-.hero .org .stat-link:hover { color: #157a45; border-bottom-style: solid; text-decoration: none; }
+.hero .stat-link { color: #2b7a52; border-bottom: 1px dashed rgba(43, 122, 82, .4); transition: color .2s, border-color .2s; }
+.hero .stat-link:hover { color: #157a45; border-bottom-style: solid; text-decoration: none; }
 /* anchor targets: offset for the sticky header (68px) */
 section[id] { scroll-margin-top: 84px; }
 .hero-quote {
